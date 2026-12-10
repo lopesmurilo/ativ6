@@ -1,0 +1,26 @@
+{
+  "name": "api-chain-of-responsibility-middlewares",
+  "version": "1.0.0",
+  "description": "API REST em Node.js e Express aplicando o padrão de projeto Chain of Responsibility por meio de Middlewares.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "middlewares",
+    "chain-of-responsibility",
+    "rest-api"
+  ],
+  "author": "Estudante",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
